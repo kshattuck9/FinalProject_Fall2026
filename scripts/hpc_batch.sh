@@ -19,4 +19,5 @@ for repetition in 1 2 3; do
       --output "results/hpc/workers-${workers}-repeat-${repetition}.json"
   done
 done
-python3 scripts/compare_batches.py results/hpc/workers-1-repeat-1.json results/hpc/workers-*-repeat-*.json
+#python3 scripts/compare_batches.py results/hpc/workers-1-repeat-1.json results/hpc/workers-*-repeat-*.json
+python3 scripts/compare_batches.py results/hpc/workers-*.json
