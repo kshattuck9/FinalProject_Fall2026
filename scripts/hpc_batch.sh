@@ -6,6 +6,8 @@
 #SBATCH --mem=2G
 #SBATCH --time=00:20:00
 #SBATCH --output=math589-final-%j.log
+#SBATCH --account=math589
+#SBATCH --partition=standard
 set -euo pipefail
 # Submit from the repository root. Supply your allocation/partition at submission
 # if your cluster requires them: sbatch --account=YOUR_ALLOCATION scripts/hpc_batch.sh
